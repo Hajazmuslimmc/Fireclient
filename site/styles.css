@@ -1,0 +1,22 @@
+:root{
+  --bg: #0b0b0b;
+  --panel: #0f0f0f;
+  --accent: #7a0b0b;
+  --accent-dark: #520606;
+  --muted: #bdbdbd;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,var(--bg) 0%, #050505 100%);color:var(--muted);min-height:100vh}
+.wrapper{max-width:900px;margin:48px auto;padding:28px;background:linear-gradient(180deg,var(--panel), #0b0b0b);border-radius:10px;box-shadow:0 6px 30px rgba(0,0,0,0.6)}
+header{display:flex;align-items:center;justify-content:space-between}
+header h1{color:#fff;margin:0;font-size:28px;letter-spacing:1px}
+.tag{color:var(--muted);margin:0}
+.hero{padding:28px 0;border-top:1px solid rgba(255,255,255,0.02)}
+.hero h2{color:#fff;margin:0 0 8px}
+.hero p{margin:0 0 16px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600}
+.btn.download{background:linear-gradient(180deg,var(--accent),var(--accent-dark));color:#fff;box-shadow:0 6px 18px rgba(122,11,11,0.25)}
+.instructions{margin-top:18px;padding:18px;border-radius:8px;background:rgba(255,255,255,0.02)}
+.instructions h3{color:#fff;margin-top:0}
+footer{margin-top:20px;color:var(--muted);font-size:13px}
+footer a{color:var(--muted);text-decoration:underline}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "fireclient",
+  "version": "0.1.0",
+  "name": "Fireclient",
+  "description": "A lightweight client inspired by Lunar/Feather — HUD, keybinds, and capes store UI (no cheats).",
+  "authors": ["Hajazmuslimmc"],
+  "contact": {
+    "homepage": "https://github.com/Hajazmuslimmc/Fireclient",
+    "sources": "https://github.com/Hajazmuslimmc/Fireclient"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hajaz.fireclient.FireClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*"
+  }
+}
